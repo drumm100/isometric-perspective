@@ -103,5 +103,5 @@ askReleaseInfo((info) => {
 
     console.log(`\n${releaseMessage}`);
     console.log('O GitHub Actions irá criar automaticamente o release com os arquivos.');
-    console.log('Verifique o progresso em: https://github.com/marceloabner/isometric-perspective/actions');
+    console.log('Verifique o progresso em: https://github.com/drumm100/isometric-perspective/actions');
 });

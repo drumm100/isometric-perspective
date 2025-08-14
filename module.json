@@ -16,9 +16,9 @@
     "minimum": "11",
     "verified": "13"
   },
-  "url": "https://github.com/arlosmolten/isometric-perspective",
-  "manifest": "https://github.com/arlosmolten/isometric-perspective/releases/latest/download/module.json",
-  "download": "https://github.com/arlosmolten/isometric-perspective/releases/latest/download/isometric-perspective.zip",
+  "url": "https://github.com/drumm100/isometric-perspective",
+  "manifest": "https://github.com/drumm100/isometric-perspective/releases/latest/download/module.json",
+  "download": "https://github.com/drumm100/isometric-perspective/releases/latest/download/isometric-perspective.zip",
   "languages": [
   {
     "lang": "en",
